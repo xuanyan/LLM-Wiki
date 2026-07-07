@@ -1,0 +1,5 @@
+# Obsidian 本地配置（工作区布局、插件、主题等因人而异）
+.obsidian/
+
+# macOS
+.DS_Store
